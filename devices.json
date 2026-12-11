@@ -1,0 +1,132 @@
+[
+    {
+        "unit": "Bilik Server (Firewall)",
+        "floor": "UG",
+        "ip": "10.65.72.3"
+    },
+    {
+        "unit": "Bilik Server",
+        "floor": "UG",
+        "ip": "10.22.9.2"
+    },
+    {
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "ip": "10.22.9.3"
+    },
+    {
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "ip": "10.22.9.4"
+    },
+    {
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "ip": "10.22.9.5"
+    },
+    {
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "ip": "10.22.9.6"
+    },
+    {
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "ip": "10.22.9.7"
+    },
+    {
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "ip": "10.22.9.8"
+    },
+    {
+        "unit": "Unit Pentadbiran",
+        "floor": "1",
+        "ip": "10.22.9.9"
+    },
+    {
+        "unit": "Unit Pentadbiran",
+        "floor": "1",
+        "ip": "10.22.9.10"
+    },
+    {
+        "unit": "Pejabat Pengarah",
+        "floor": "1",
+        "ip": "10.22.9.11"
+    },
+    {
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "ip": "10.22.9.12"
+    },
+    {
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "ip": "10.22.9.13"
+    },
+    {
+        "unit": "Jabatan Hal Ehwal Pelajar (JHEP)",
+        "floor": "2",
+        "ip": "10.22.9.14"
+    },
+    {
+        "unit": "Jabatan Pembangunan ICT (JICT)",
+        "floor": "2",
+        "ip": "10.22.9.15"
+    },
+    {
+        "unit": "Jabatan Pengajian Kepimpinan (JKEP)",
+        "floor": "3",
+        "ip": "10.22.9.16"
+    },
+    {
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "3",
+        "ip": "10.22.9.17"
+    },
+    {
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "ip": "10.22.9.18"
+    },
+    {
+        "unit": "Jabatan Pengajian Luar (JPL)",
+        "floor": "3",
+        "ip": "10.22.9.20"
+    },
+    {
+        "unit": "Jabatan Pembangunan dan Penyelidikan (R&D)",
+        "floor": "3",
+        "ip": "10.22.9.21"
+    },
+    {
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "ip": "10.22.9.22"
+    },
+    {
+        "unit": "Jabatan Pembangunan dan Penyelidikan (R&D)",
+        "floor": "3",
+        "ip": "10.22.9.23"
+    },
+    {
+        "unit": "Bilik Server",
+        "floor": "UG",
+        "ip": "10.22.9.24"
+    },
+    {
+        "unit": "Bilik Server (Smart Bilik Server)",
+        "floor": "UG",
+        "ip": "10.22.9.26"
+    },
+    {
+        "unit": "Perpustakaan",
+        "floor": "3",
+        "ip": "10.22.9.27"
+    },
+    {
+        "unit": "Dewan Tun Tan Siew Sin",
+        "floor": "1",
+        "ip": "10.22.9.28"
+    }
+]

@@ -1,0 +1,802 @@
+[
+    {
+        "timestamp": "2026-12-11 16:15:57",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 16:05:51",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 15:55:53",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 15:28:02",
+        "ip": "10.22.9.13",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 15:26:43",
+        "ip": "10.22.9.13",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 15:24:58",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 15:24:51",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 10:24:33",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:55:40",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 09:52:41",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 09:49:44",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:43:10",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 09:42:54",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:42:48",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 09:42:43",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:42:33",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 09:42:08",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:42:03",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 09:41:58",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:41:53",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 09:41:38",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:41:33",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-11 09:41:29",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:41:29",
+        "ip": "10.22.9.18",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:41:29",
+        "ip": "10.22.9.14",
+        "unit": "Jabatan Hal Ehwal Pelajar (JHEP)",
+        "floor": "2",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-11 09:41:28",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:49:04",
+        "ip": "10.22.9.7",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:48:54",
+        "ip": "10.22.9.7",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:53",
+        "ip": "10.22.9.3",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:53",
+        "ip": "10.22.9.4",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:49",
+        "ip": "10.22.9.13",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:48",
+        "ip": "10.22.9.6",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:43",
+        "ip": "10.22.9.5",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:34",
+        "ip": "10.22.9.3",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:34",
+        "ip": "10.22.9.6",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:34",
+        "ip": "10.22.9.5",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:34",
+        "ip": "10.22.9.4",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:30",
+        "ip": "10.22.9.13",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:24",
+        "ip": "10.22.9.13",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:23",
+        "ip": "10.22.9.6",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:23",
+        "ip": "10.22.9.3",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:23",
+        "ip": "10.22.9.5",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:23",
+        "ip": "10.22.9.4",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:15",
+        "ip": "10.22.9.13",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:14",
+        "ip": "10.22.9.5",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:14",
+        "ip": "10.22.9.6",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:14",
+        "ip": "10.22.9.4",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:46:14",
+        "ip": "10.22.9.3",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:36:40",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:33:41",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:13:41",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:11:42",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:07:03",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-12-01 16:06:45",
+        "ip": "10.22.9.14",
+        "unit": "Jabatan Hal Ehwal Pelajar (JHEP)",
+        "floor": "2",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:06:45",
+        "ip": "10.22.9.18",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-12-01 16:06:44",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:28",
+        "ip": "10.22.9.28",
+        "unit": "Dewan Tun Tan Siew Sin",
+        "floor": "1",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:28",
+        "ip": "10.22.9.27",
+        "unit": "Perpustakaan",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:28",
+        "ip": "10.22.9.26",
+        "unit": "Bilik Server (Smart Bilik Server)",
+        "floor": "UG",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:28",
+        "ip": "10.22.9.24",
+        "unit": "Bilik Server",
+        "floor": "UG",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.17",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.20",
+        "unit": "Jabatan Pengajian Luar (JPL)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.23",
+        "unit": "Jabatan Pembangunan dan Penyelidikan (R&D)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.16",
+        "unit": "Jabatan Pengajian Kepimpinan (JKEP)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.21",
+        "unit": "Jabatan Pembangunan dan Penyelidikan (R&D)",
+        "floor": "3",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.13",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.15",
+        "unit": "Jabatan Pembangunan ICT (JICT)",
+        "floor": "2",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.8",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.12",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.11",
+        "unit": "Pejabat Pengarah",
+        "floor": "1",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.10",
+        "unit": "Unit Pentadbiran",
+        "floor": "1",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.9",
+        "unit": "Unit Pentadbiran",
+        "floor": "1",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.5",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.7",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.6",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.3",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.4",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.22.9.2",
+        "unit": "Bilik Server",
+        "floor": "UG",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 15:39:27",
+        "ip": "10.65.72.3",
+        "unit": "Bilik Server (Firewall)",
+        "floor": "UG",
+        "status": "ONLINE",
+        "event": "RECOVERED: NODE ONLINE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:52",
+        "ip": "10.22.9.28",
+        "unit": "Dewan Tun Tan Siew Sin",
+        "floor": "1",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:52",
+        "ip": "10.22.9.27",
+        "unit": "Perpustakaan",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:52",
+        "ip": "10.22.9.26",
+        "unit": "Bilik Server (Smart Bilik Server)",
+        "floor": "UG",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:52",
+        "ip": "10.22.9.24",
+        "unit": "Bilik Server",
+        "floor": "UG",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:52",
+        "ip": "10.22.9.17",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:52",
+        "ip": "10.22.9.22",
+        "unit": "Jabatan Pengajian Luar (Bilik Komputer Abid 6)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:52",
+        "ip": "10.22.9.23",
+        "unit": "Jabatan Pembangunan dan Penyelidikan (R&D)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:52",
+        "ip": "10.22.9.21",
+        "unit": "Jabatan Pembangunan dan Penyelidikan (R&D)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:52",
+        "ip": "10.22.9.20",
+        "unit": "Jabatan Pengajian Luar (JPL)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.16",
+        "unit": "Jabatan Pengajian Kepimpinan (JKEP)",
+        "floor": "3",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.13",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.15",
+        "unit": "Jabatan Pembangunan ICT (JICT)",
+        "floor": "2",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.12",
+        "unit": "Jabatan Pengajian Asas Perkastaman (JPAP)",
+        "floor": "2",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.11",
+        "unit": "Pejabat Pengarah",
+        "floor": "1",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.10",
+        "unit": "Unit Pentadbiran",
+        "floor": "1",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.9",
+        "unit": "Unit Pentadbiran",
+        "floor": "1",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.2",
+        "unit": "Bilik Server",
+        "floor": "UG",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.6",
+        "unit": "Makmal Komputer 1",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:51",
+        "ip": "10.22.9.7",
+        "unit": "Unit Kewangan",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    },
+    {
+        "timestamp": "2026-11-26 14:23:50",
+        "ip": "10.22.9.3",
+        "unit": "Makmal Komputer 2",
+        "floor": "G",
+        "status": "DOWN",
+        "event": "CRITICAL: NODE UNREACHABLE"
+    }
+]
